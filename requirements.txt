@@ -1,0 +1,8 @@
+flask
+requests
+pandas
+plotly
+psycopg2-binary
+sqlalchemy
+python-dotenv
+waitress
